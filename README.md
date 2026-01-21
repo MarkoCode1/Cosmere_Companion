@@ -12,3 +12,7 @@ A way to help those who may forget all the charcters within the cosmere
 ### What I have so Far:
 I created a couple classes starting with a welcome class that when run opens up a window that welcomes the user.
 Made a book select, character, and Mistborn classes. Mainly all for testing to see if the windows open and buttons work. 
+
+# 2.
+### Added search function:
+Added a way for the user to cearch for a character, probably going to get rid of the "pick a book first" option. Going to figure out how to add a spoiler button(?) for the description of a character. Added more character for Mistborn. 

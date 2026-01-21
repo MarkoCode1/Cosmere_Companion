@@ -1,5 +1,5 @@
 import tkinter as tk
-import book_select  
+import series_select  
 import search_window
 
 root = tk.Tk()
@@ -11,7 +11,7 @@ label.pack(pady=50)
 
 def on_click():
     root.withdraw()
-    search_window.open_window(root)
+    series_select.open_window(root)
 
 button = tk.Button(root, text = "Start Here", command = on_click, width = 20, height = 2, font = ("Times New Roman", 14))
 button.pack()

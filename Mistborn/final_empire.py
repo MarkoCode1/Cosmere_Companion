@@ -1,20 +1,32 @@
 import tkinter as tk
 from Character import Character_list
+from search_window import NameSearch
 
 
 def open_window(previous_window):
+    previous_window.withdraw()  # hide main window
+
     book = tk.Toplevel(previous_window)
     book.title("The Final Empire")
-    book.geometry("500x400")
+    book.geometry("800x500")  # larger for search frame
 
-    label = tk.Label(book, text="Welcome to The Final Empire", font=("Times New Roman", 20))
+    label = tk.Label(book, text="Mistborn: The Final Empire", font=("Times New Roman", 20))
     label.pack(pady=20)
 
+    # Add the search frame
+    search = NameSearch(book)
+    search.pack(pady=10, fill="both", expand=True)
+
+    # Back button
+    tk.Button(book, text="Back", command=lambda: [previous_window.deiconify(), book.destroy()]).pack(pady=10)
+
+    # Handle window close (click X)
     def on_close():
         previous_window.deiconify()
         book.destroy()
 
     book.protocol("WM_DELETE_WINDOW", on_close)
+
 
 
 vin = Character_list("Vin", 17, "Scadrial", True, "Main protagonist of Mistborn series.", "Mistborn: The Final Empire")
